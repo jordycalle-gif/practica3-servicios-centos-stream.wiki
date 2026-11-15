@@ -64,10 +64,3 @@ El presente Runbook Técnico documenta la arquitectura, despliegue, endurecimien
 
 ---
 
-## 4. Índice de Navegación del Runbook
-
-* [01-SSH — Administración Remota Segura](01-SSH)
-* [02-NTP — Sincronización Horaria Corporativa](02-NTP)
-* [03-FTP — Transferencia de Archivos Restringida](03-FTP)
-* [04-HTTP — Servidor Web Corporativo](04-HTTP)
-
